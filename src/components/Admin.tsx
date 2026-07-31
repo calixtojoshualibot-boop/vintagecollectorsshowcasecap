@@ -8,7 +8,7 @@ import {
 
 interface Props { onBack: () => void; }
 
-const CONDITIONS = ['good','renovated conditon'] as const;
+const CONDITIONS = ['good','renovated condition'] as const;
 const COND_STYLES: Record<string,string> = {
   good:'bg-emerald-500', 'renovated condition':'bg-green-500',
 };
